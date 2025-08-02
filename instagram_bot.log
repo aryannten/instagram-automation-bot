@@ -1,0 +1,27 @@
+2025-08-02 23:15:04,929 - INFO - ====== WebDriver manager ======
+2025-08-02 23:15:06,435 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-02 23:15:09,519 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-02 23:15:13,177 - INFO - There is no [win64] chromedriver "138.0.7204.183" for browser google-chrome "138.0.7204" in cache
+2025-08-02 23:15:13,177 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-02 23:16:06,013 - INFO - WebDriver version 138.0.7204.183 selected
+2025-08-02 23:16:06,013 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.183/win32/chromedriver-win32.zip
+2025-08-02 23:16:06,031 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/138.0.7204.183/win32/chromedriver-win32.zip
+2025-08-02 23:16:06,688 - INFO - Driver downloading response is 200
+2025-08-02 23:16:08,419 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-02 23:16:14,088 - INFO - Driver has been saved in cache [C:\Users\Aryan\.wdm\drivers\chromedriver\win64\138.0.7204.183]
+2025-08-02 23:35:18,405 - INFO - ====== WebDriver manager ======
+2025-08-02 23:35:19,963 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-02 23:35:20,547 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-02 23:35:21,146 - INFO - Driver [C:\Users\Aryan\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-08-02 23:52:36,430 - INFO - ====== WebDriver manager ======
+2025-08-02 23:52:37,946 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-02 23:52:38,749 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-02 23:52:39,356 - INFO - Driver [C:\Users\Aryan\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-08-02 23:56:52,679 - INFO - ====== WebDriver manager ======
+2025-08-02 23:56:53,983 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-02 23:56:54,511 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-02 23:56:54,992 - INFO - Driver [C:\Users\Aryan\.wdm\drivers\chromedriver\win64\138.0.7204.183\chromedriver-win32/THIRD_PARTY_NOTICES.chromedriver] found in cache
+2025-08-02 23:56:55,020 - ERROR - Failed to setup WebDriver: [WinError 193] %1 is not a valid Win32 application
+2025-08-03 00:10:59,104 - INFO - ====== WebDriver manager ======
+2025-08-03 00:11:00,531 - INFO - Get LATEST chromedriver version for google-chrome
+2025-08-03 00:11:01,000 - ERROR - Failed to setup WebDriver: Could not reach host. Are you offline?

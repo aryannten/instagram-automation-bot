@@ -1,0 +1,7 @@
+# Instagram Credentials
+# Replace with your actual Instagram username and password
+INSTAGRAM_USERNAME=your_instagram_username
+INSTAGRAM_PASSWORD=your_instagram_password
+
+# Optional: Additional configuration
+# You can override settings from config.py here if needed 
